@@ -5,21 +5,22 @@ Niche: Christian car owners. Store: Walmart (text only, no store branding in any
 ## On-screen text (added in TikTok, top center)
 | Time | Text |
 |---|---|
-| 0.00 to 8.94 | Christian car owners RUN, don't walk to Walmart 🏃‍♂️✝️ |
-| 8.94 to 10.26 | JK... we sell these 😅 |
-| 10.26 to 12.49 | Comment "AMEN" for the link 🙏 |
+| 0.00 to 8.97 | Christian car owners RUN, don't walk to Walmart 🏃‍♂️✝️ |
+| 8.97 to 10.27 | JK... we sell these 😅 |
+| 10.27 to 12.50 | Comment "AMEN" for the link 🙏 |
 
 ## Cut list (Praise, Elevation Worship, 86 BPM)
 | Time | Shot | Clip in point |
 |---|---|---|
 | 0.00 to 1.63 | NEW: shoppers rush a pallet display | tbd |
-| 1.63 to 3.04 | NEW: POV hand puts a box in the cart | tbd |
-| 3.04 to 4.46 | demo 01 roll out | 1.15 |
-| 4.46 to 6.46 | demo 03 light on, hits at 5.15 | 0.34 |
-| 6.46 to 7.73 | demo 05 path glide | 2.40 |
-| 7.73 to 8.94 | demo 07 open door | 1.60 |
-| 8.94 to 10.26 | demo 04 push in | 2.40 |
-| 10.26 to 12.49 | demo 08 foot on path | 0.00 |
+| 1.63 to 2.33 | NEW: POV hand puts a box in the cart | tbd |
+| 2.33 to 3.73 | demo 01 roll out | 1.15 |
+| 3.73 to 5.17 | demo 02 install, 1.5x speed | 0.30 |
+| 5.17 to 6.47 | demo 03 light on, slow zoom | 1.00 |
+| 6.47 to 7.73 | demo 05 path glide | 2.40 |
+| 7.73 to 8.97 | demo 07 open door | 1.60 |
+| 8.97 to 10.27 | demo 06 both mats from the back seat, 1.4x speed | 0.40 |
+| 10.27 to 12.50 | demo 08 foot on path, slow zoom | 0.00 |
 
 ## Frame prompt, new shot 1
 Everyday iPhone photo from chest height inside a big generic warehouse style store. A wooden pallet stacked with plain black flat boxes, and one lit gold cross car mat from the reference standing upright on top as the display. Five ordinary adults of mixed ages in normal winter clothes hurry toward it and reach for boxes, excited, clearly separated. Generic shelves and flat store lighting. Dry natural skin, no gloss. No store logo, no signs, no text, no seasonal decor.

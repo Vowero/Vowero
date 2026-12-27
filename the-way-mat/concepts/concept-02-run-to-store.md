@@ -9,18 +9,17 @@ Niche: Christian car owners. Store: Walmart (text only, no store branding in any
 | 8.97 to 10.27 | JK... we sell these 😅 |
 | 10.27 to 12.50 | Comment "AMEN" for the link 🙏 |
 
-## Cut list (Praise, Elevation Worship, 86 BPM)
-| Time | Shot | Clip in point |
+## Final cut, approved (videos/concept-02-run-to-store-v2.mp4, Praise, Elevation Worship, 86 BPM)
+| Time | Shot | Clip in demos-v3 |
 |---|---|---|
-| 0.00 to 1.63 | NEW: people rush the pallet and grab boxes, boxes only, no mat | tbd |
-| 1.63 to 2.33 | NEW: POV hand puts a box in the cart | tbd |
-| 2.33 to 3.73 | demo 01 roll out | 1.15 |
-| 3.73 to 5.17 | demo 02 install, 1.5x speed | 0.30 |
-| 5.17 to 6.47 | NEW: hand clicks the remote, mat lights up | 1.00 |
-| 6.47 to 7.73 | demo 05 path glide | 2.40 |
-| 7.73 to 8.97 | demo 07 open door | 1.60 |
-| 8.97 to 10.27 | demo 06 both mats from the back seat, 1.4x speed | 0.40 |
-| 10.27 to 12.50 | demo 08 foot on path, slow zoom | 0.00 |
+| 0.00 to 1.63 | Crowd rush | 1 |
+| 1.63 to 2.33 | People run off with boxes | 1, from 3.02s |
+| 2.33 to 3.75 | Roll out | 2 |
+| 3.75 to 5.17 | Install | 3 |
+| 5.17 to 6.46 | Remote click, light on | 4 |
+| 6.46 to 7.75 | Path glide | 5 |
+| 7.75 to 8.96 | Open door | 6 |
+| 8.96 to 12.50 | Back seat | 7 |
 
-## Photos
-Approved and pending photos are in frames-v2, numbered in video order. The mat only turns on with the remote.
+Photos: frames-v3. No shopping cart, no foot shot.
+Caption: He already lit the way. You just walk it ✝️ #christiantiktok #jesus #cartok #caraccessories

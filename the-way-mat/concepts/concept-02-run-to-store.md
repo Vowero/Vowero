@@ -12,7 +12,7 @@ Niche: Christian car owners. Store: Walmart (text only, no store branding in any
 ## Cut list (Praise, Elevation Worship, 86 BPM)
 | Time | Shot | Clip in point |
 |---|---|---|
-| 0.00 to 1.63 | NEW: POV cart rushes toward the pallet, no people | tbd |
+| 0.00 to 1.63 | NEW: people rush the pallet and grab boxes, boxes only, no mat | tbd |
 | 1.63 to 2.33 | NEW: POV hand puts a box in the cart | tbd |
 | 2.33 to 3.73 | demo 01 roll out | 1.15 |
 | 3.73 to 5.17 | demo 02 install, 1.5x speed | 0.30 |

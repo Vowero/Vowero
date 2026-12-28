@@ -20,7 +20,10 @@ All clips are 1080p HappyWan Prime in demos-v4, 4s each.
 | 3.92 to 4.92 | Install | 3-install |
 | 4.92 to 6.88 | Remote click, light on at 5.42 | 4-remote-on |
 | 6.88 to 8.25 | Path (use 0.4 to 2.0s, the dashboard gets soft from 2.0 to 2.9s) | 5-path |
-| 8.25 to 10.4 | Open door at night | 6-open-door |
+| 8.25 to 9.38 | Open door at night, steering wheel in frame | 6-open-door |
+| 9.38 to 10.4 | Back seat | 7-back-seat |
+
+On-screen captions (final): 0 to 5.42 the hook, 8.25 to end the comment line. No text from 5.42 to 8.25. A no-captions copy is saved next to it.
 
 Caption: He already lit the way ✝️ #christiantiktok #jesus #cartok #caraccessories
 

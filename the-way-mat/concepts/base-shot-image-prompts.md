@@ -57,3 +57,9 @@ Edit the second photo. Keep the same black car, hood, windshield, driveway, refl
 Attach: mat-product-reference.png + image 10
 
 Edit the second photo. Keep the same car, hood, windshield, driveway, camera angle and daylight. The mat is now fully rolled out and lies flat on the hood, following its gentle curve, with the top of the mat toward the windshield and the bottom toward the camera. It is as wide as the roll was, and stays fully on the hood. Copy the mat design exactly from the first photo: black carpet, black stitched edge, one cut-out at the top left only, three crosses on a hill, dotted rays, and one winding path of small dots. Its lights are OFF, so every dot is a small, dull, pale bead with no glow. No hands, no plastic, no knife. Real iPhone photo, vertical 9:16, no text, no logos.
+
+## 10b. Roll out, start (size fix)
+Image 11 is good. In the first image 10 the roll is about 40% wider than the mat and sits too high.
+Attach: image 11 + the first image 10
+
+Edit the first photo. Keep the car, hood, windshield, driveway, camera angle and daylight exactly the same. Replace the flat mat with the same mat rolled up, using the roll and the two hands from the second photo. The roll sits exactly where the bottom edge of the flat mat is now, at the same slight angle, low on the hood and close to the camera. The roll is exactly as wide as the bottom edge of the flat mat, not wider: its left end lines up with the mat's bottom left corner and its right end lines up with the mat's bottom right corner. The hood above the roll is empty and clean. The two hands in dark charcoal hoodie sleeves rest on top of the roll, one near each end, and stay the same natural size as in the second photo. Only the plain matte black underside of the mat is visible, no design. Five fingers on each hand, natural matte skin, no rings, no watch. Real iPhone photo, vertical 9:16, no text, no logos.

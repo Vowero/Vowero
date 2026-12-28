@@ -8,6 +8,12 @@ Attach: frames-c3/11-rollout-end-vee.jpg + frames-v3/4a-remote-off.png
 
 Vertical 9:16 iPhone photo, taken leaning over the driver's seat and looking straight down into the driver's footwell of a normal, slightly used black car in soft daylight. Use the second photo only for the camera angle and layout. No hands, no remote. The exact car mat from the first photo lies completely flat on the carpet, tucked under the pedals, and fills the footwell like a real fitted driver mat. Copy the mat exactly: black carpet, black stitched edge, one cut-out at the top left only, three crosses on a hill, dotted rays, one winding path of small dots. Its lights are OFF, so every dot is a small, dull, pale bead with no glow. Brake pedal, gas pedal and dead pedal clearly visible, front edge of the grey fabric seat at the bottom. Real carpet lint and light wear, sharp focus, true iPhone colors. No text, no logos, no studio look.
 
+## 1b. Dot color fix
+The first image 1 is approved except the dots, which look gold and half lit.
+Attach: image 1 + frames-c3/11-rollout-end-vee.jpg
+
+Edit the first photo. Change only the color of the dots on the mat. Right now they look gold and slightly lit. Make every dot a dull, pale, off-white plastic bead with no shine and no glow, exactly like the dots on the mat in the second photo. Keep every dot in the same place and at the same size. Keep everything else exactly the same: mat shape, crosses, rays, path, car, pedals, seat, daylight, camera. No text, no logos.
+
 ## 2. Install, start
 Attach: image 1
 

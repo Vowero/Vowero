@@ -25,25 +25,15 @@ Attach: image 1
 Edit this photo. Keep the camera, car, pedals, seat, light and mat exactly the same. Add two adult hands in dark charcoal hoodie sleeves coming in from the bottom left and bottom right, palms pressed flat on the two near corners of the mat, fingers slightly spread. The mat is completely flat. The hands do not cover the path or the crosses. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers on each hand, no rings, no watch. Lights OFF. No text, no logos.
 
 ## 4. Remote, light off
-Attach: image 1
+Image 5 is approved (frames-v4/5-remote-on.jpg). Make image 4 from it so the room light matches on both sides of the click.
+Attach: frames-v4/5-remote-on.jpg
 
-Edit this photo. Keep the camera, car, pedals, seat, light and mat exactly the same. Add one adult right hand in a dark charcoal hoodie sleeve coming in from the bottom right, holding a small plain black remote with four round buttons, thumb resting on the top button. The hand is only over the lower right corner of the mat and does not cover the crosses or most of the path. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers, no rings, no watch. Lights OFF. No text, no logos.
+Edit this photo. The mat is now switched OFF. Turn every dot into an unlit, dull, matte, light grey-beige plastic bead, like tiny LED bulbs with no power. No glow, no yellow, no gold, no shine, no sparkle, no halo. The design is still easy to see against the black carpet. Remove all the gold light from the dashboard, the console, the seat, the hand and the sleeve, so those parts go back to plain black and grey. Keep the soft, dim daylight exactly as bright as it is now. Keep every dot in the same place and at the same size, and keep everything in exactly the same position: hand, thumb, remote, sleeve, mat, crosses, rays, path, car, pedals, seat and camera. No text, no logos.
 
-## 5. Remote, light on
-Attach: image 4 + mat-product-reference.png
+## 6. Path, start (night)
+Attach: frames-v4/5-remote-on.jpg + frames-v3/7-back-seat.png
 
-Edit the first photo. Change only the light. Every dot on the mat is now ON and glows strong warm gold like the mat in the second photo, the crosses brightest. The daylight is much dimmer, so the glow stands out. Warm gold light clearly reflects on the pedals, the underside of the dashboard, the door sill, the carpet around the mat, the seat edge, the hand and the sleeve. The hand, fingers, thumb, remote, camera, car and mat stay in exactly the same position. Each dot stays separate and sharp. No light beam from the remote, no lens flare, no text, no logos.
-
-## 5b. Remote, light on, stronger glow
-The first image 5 lines up perfectly but the glow is weak and the car is still in full daylight.
-Attach: image 5 + frames-v3/7-back-seat.png
-
-Edit the first photo. Change only the light. Use the second photo only as the example of how strong the glow and the dark should be. It is now night and the car is dark, with almost no daylight. The mat is the only light source. Every dot shines bright warm amber gold with a soft glow around it, the three crosses brightest, almost white gold in the middle. The mat clearly lights up the car around it: strong amber light on the underside of the dashboard, all three pedals, the door sill on the left, the center console on the right, the carpet around the mat, the front edge of the seat, and the lower side of the hand and sleeve. Areas far from the mat fall into deep shadow. Each dot stays separate and sharp. Keep everything in exactly the same position: hand, thumb, remote, sleeve, mat, crosses, rays, path, car, pedals, seat and camera. Do not copy the camera angle or the car from the second photo. No light beam from the remote, no lens flare, no text, no logos.
-
-## 6. Path, start
-Attach: image 5
-
-Edit this photo. Remove the hand, sleeve and remote, and show the mat and carpet that were behind them. Keep everything else exactly the same: camera, car, pedals, seat, strong warm gold glow and all the gold reflections. Each dot stays separate and sharp. No text, no logos.
+Edit the first photo. Remove the hand, sleeve and remote, and show the mat and carpet that were behind them. Then change the light to night. Use the second photo only as the example of how strong the glow and the dark should be. There is no daylight at all, also not on the left side by the door. The mat is the only light source. Every dot shines bright warm amber gold with a soft glow around it, the three crosses brightest. Strong amber light covers the underside of the dashboard, all three pedals, the door sill, the center console, the carpet around the mat and the front edge of the seat. Corners far from the mat are almost black. Each dot stays separate and sharp. Keep the camera, car, pedals, seat and mat in exactly the same position. Do not copy the camera angle or the car from the second photo. No lens flare, no text, no logos.
 
 ## 7. Path, end
 Attach: image 6

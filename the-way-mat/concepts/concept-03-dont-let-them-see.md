@@ -11,18 +11,16 @@ Sound: "Ordinary (Wedding Version)", Alex Warren, tiktok.com/music/x-74831686959
 | 5.46 to 8.25 | It's a car mat that lights the way to the cross 😭 |
 | 8.25 to 10.4 | Comment "WAY" for the link 🙏 |
 
-## Cut list (v3)
-| Time | Shot | Source |
+## Cut list (final, videos/concept-03-dont-let-them-see-final.mp4)
+All clips are 1080p HappyWan Prime in demos-v4, 4s each.
+| Time | Shot | Clip |
 |---|---|---|
-| 0.00 to 2.50 | Plastic cut open and pulled off | demos-v3/8 |
-| 2.50 to 3.92 | Roll out on the hood | demos-v3/9 |
-| 3.92 to 4.92 | Install | demos-v3/3 |
-| 4.92 to 6.88 | Remote click, light on at 5.46 | demos-v3/4 |
-| 6.88 to 8.25 | Path glide | demos-v3/5 |
-| 8.25 to 9.25 | Open door | demos-v3/6 |
-| 9.25 to 10.4 | Back seat | demos-v3/7 |
-
-Shots 3 to 7 are still 720p, to be swapped at the same times. Do not use demos-v3/2 here, it is a different car.
+| 0.00 to 2.50 | Plastic cut open and pulled off | 1-cut-plastic |
+| 2.50 to 3.92 | Roll out on the hood | 2-roll-out |
+| 3.92 to 4.92 | Install | 3-install |
+| 4.92 to 6.88 | Remote click, light on at 5.42 | 4-remote-on |
+| 6.88 to 8.25 | Path (use 0.4 to 2.0s, the dashboard gets soft from 2.0 to 2.9s) | 5-path |
+| 8.25 to 10.4 | Open door at night | 6-open-door |
 
 Caption: He already lit the way ✝️ #christiantiktok #jesus #cartok #caraccessories
 

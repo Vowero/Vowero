@@ -2,7 +2,7 @@
 
 Niche: Christians with cars. Length: 12.45s.
 References: opening from tiktok.com/@axion.drive/video/7662544797156003085, hook text from tiktok.com/@blessedbeam/video/7701883613448654094.
-Sound: "God, thank you for everything" (Christ Lives, Jovem Italo, Italo Souza), from tiktok.com/@chrisward1978/video/7702875859060821279. 144 BPM. Drops: 0.51, 6.01, 7.92.
+Sound: BEING REPLACED, not trending anymore. First cut used "God, thank you for everything" (Christ Lives, Jovem Italo, Italo Souza), from tiktok.com/@chrisward1978/video/7702875859060821279. 144 BPM. Drops: 0.51, 6.01, 7.92.
 
 ## On-screen text (added in TikTok, top center)
 | Time | Text |

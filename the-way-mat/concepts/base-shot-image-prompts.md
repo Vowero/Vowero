@@ -1,0 +1,49 @@
+# Image prompts for the 5 base shots (1080p redo)
+
+Make them in this order, in one Gemini chat, 9:16. Attach mat-product-reference.png to every prompt.
+Clips: install = 2 to 3, remote = 4 to 5, path = 6 to 7, open door = 8, back seat = 9.
+
+## 1. Master (mat in car, lights off)
+Attach: mat-product-reference.png + frames-v3/4a-remote-off.png
+
+Vertical 9:16 photo taken on an iPhone by a person leaning over the driver's seat, looking straight down into the driver's footwell of a normal, slightly used black car on a cloudy day. Use the second photo only for the camera angle and layout. No hands, no remote. The car mat from the first photo lies completely flat on the carpet, tucked right under the pedals, and fills the footwell the way a real fitted driver mat does. Copy the mat exactly: black carpet, black stitched edge, one cut-out at the top left only, three crosses on a hill, dotted rays, and one winding path of small dots. Its lights are OFF, so every dot is a small, dull, pale bead with no glow at all. Brake pedal, gas pedal and dead pedal are clearly visible, with the front edge of the grey fabric seat at the bottom. Real carpet lint and light wear, natural soft daylight, sharp focus, true iPhone colors. No text, no logos, no studio look.
+
+## 2. Install, start
+Attach: mat-product-reference.png + image 1
+
+Edit the second photo. Keep the same camera, car, pedals, seat and light. Two adult hands in dark charcoal hoodie sleeves come in from the bottom left and bottom right corners and hold the two near corners of the mat, lifting only the near edge about 6 inches off the floor, so the mat bends gently and bare car carpet shows underneath. The far end stays flat under the pedals. Thumbs on top, fingers underneath. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers on each hand, no rings, no watch. The mat keeps the same size and design, lights OFF. No text, no logos.
+
+## 3. Install, end
+Attach: mat-product-reference.png + image 1
+
+Edit the second photo. Keep everything the same. Add two adult hands in dark charcoal hoodie sleeves coming in from the bottom left and bottom right, palms pressed flat on the two near corners of the mat, fingers slightly spread. The mat is completely flat. The hands do not cover the path or the crosses. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers on each hand, no rings, no watch. Lights OFF. No text, no logos.
+
+## 4. Remote, light off
+Attach: mat-product-reference.png + image 1
+
+Edit the second photo. Keep everything the same. Add one adult right hand in a dark charcoal hoodie sleeve coming in from the bottom right, holding a small plain black remote with four round buttons, thumb resting on the top button. The hand is only over the lower right corner of the mat and does not cover the crosses or most of the path. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers, no rings, no watch. Lights OFF. No text, no logos.
+
+## 5. Remote, light on
+Attach: mat-product-reference.png + image 4
+
+Edit the second photo. Change only the light. Every dot on the mat is now switched ON and glows strong warm gold like the first photo, the crosses brightest. The daylight is much dimmer, so the glow stands out. Warm gold light clearly reflects on the pedals, the underside of the dashboard, the door sill, the carpet around the mat, the seat edge, the hand and the sleeve. The hand, fingers, thumb, remote, camera and mat stay in exactly the same position. Each dot stays separate and sharp. No light beam from the remote, no lens flare, no text, no logos.
+
+## 6. Path, start
+Attach: mat-product-reference.png + image 5
+
+Edit the second photo. Remove the hand, sleeve and remote, and show the mat and carpet that were behind them. Keep everything else the same: camera, car, pedals, seat, strong warm gold glow and all the gold reflections. Each dot stays separate and sharp. No text, no logos.
+
+## 7. Path, end
+Attach: mat-product-reference.png + image 6
+
+Same car, same mat, same light as the second photo, but the phone has moved straight forward and closer, toward the three crosses. The crosses, rays and hill fill the upper middle of the frame, with the brake pedal still visible at the top and the winding path running down and out of the bottom of the frame. The mat design is unchanged and every dot is a separate, sharp point of warm gold light. Black carpet texture is visible between the dots. Real iPhone night photo, no text, no logos.
+
+## 8. Open door
+Attach: mat-product-reference.png + image 6 + frames-v3/6-open-door.png
+
+Vertical 9:16 iPhone photo at night, standing outside the same black car with the driver's door wide open, looking down past the door sill into the driver's footwell. Use the third photo only for the camera angle. The glowing mat from the first photo lies flat under the pedals and fills the footwell. It is the only strong light: warm gold light spills on the underside of the dashboard, the pedals, the side of the seat, the door sill and the wet asphalt by the car. Copy the mat exactly: one cut-out at the top left only, three crosses, rays, hill, winding path, each dot separate and sharp. Slight natural phone grain, dark parking lot, no people, no text, no logos.
+
+## 9. Back seat
+Attach: mat-product-reference.png + image 6 + frames-v3/7-back-seat.png
+
+Vertical 9:16 iPhone photo at night inside the same car, taken from the back seat between the two front seats, looking down at the driver's footwell. Use the third photo only for the camera angle. The steering wheel is at the top left, the shifter and cup holders on the right, the grey fabric driver's seat edge at the bottom left. The glowing mat from the first photo lies flat under the pedals. Its warm gold light reflects on the steering wheel, the underside of the dashboard, the pedals, the side of the center console and the seat. Copy the mat exactly: one cut-out at the top left only, three crosses, rays, hill, winding path, each dot separate and sharp. Slight natural phone grain, no people, no text, no logos.

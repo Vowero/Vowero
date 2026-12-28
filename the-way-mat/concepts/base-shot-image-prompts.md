@@ -1,7 +1,7 @@
-# Image prompts for the 5 base shots (1080p redo)
+# Image prompts for the 6 base shots (1080p redo)
 
 Make them in this order, in one Gemini chat, 9:16. Attach mat-product-reference.png to every prompt.
-Clips: install = 2 to 3, remote = 4 to 5, path = 6 to 7, open door = 8, back seat = 9.
+Clips: roll out = 10 to 11, install = 2 to 3, remote = 4 to 5, path = 6 to 7, open door = 8, back seat = 9.
 
 ## 1. Master (mat in car, lights off)
 Attach: mat-product-reference.png + frames-v3/4a-remote-off.png
@@ -47,3 +47,13 @@ Vertical 9:16 iPhone photo at night, standing outside the same black car with th
 Attach: mat-product-reference.png + image 6 + frames-v3/7-back-seat.png
 
 Vertical 9:16 iPhone photo at night inside the same car, taken from the back seat between the two front seats, looking down at the driver's footwell. Use the third photo only for the camera angle. The steering wheel is at the top left, the shifter and cup holders on the right, the grey fabric driver's seat edge at the bottom left. The glowing mat from the first photo lies flat under the pedals. Its warm gold light reflects on the steering wheel, the underside of the dashboard, the pedals, the side of the center console and the seat. Copy the mat exactly: one cut-out at the top left only, three crosses, rays, hill, winding path, each dot separate and sharp. Slight natural phone grain, no people, no text, no logos.
+
+## 10. Roll out, start (same car as the plastic photos)
+Attach: mat-product-reference.png + frames-c3/3b-unwrapped-vee.jpg
+
+Edit the second photo. Keep the same black car, hood, windshield, driveway, reflections, camera angle and daylight. All the plastic wrap and the red knife are gone. The same rolled car mat now sits straight across the lower part of the hood, close to the camera, as a clean bare roll with only its plain matte black underside showing and the black stitched edge visible at the ends. No design is visible yet. The same two hands in dark charcoal hoodie sleeves rest on top of the roll, one near each end, ready to push it toward the windshield. Natural dry matte skin with pores, knuckle wrinkles and light arm hair, five fingers on each hand, no rings, no watch. Real iPhone photo, vertical 9:16, no text, no logos.
+
+## 11. Roll out, end
+Attach: mat-product-reference.png + image 10
+
+Edit the second photo. Keep the same car, hood, windshield, driveway, camera angle and daylight. The mat is now fully rolled out and lies flat on the hood, following its gentle curve, with the top of the mat toward the windshield and the bottom toward the camera. It is as wide as the roll was, and stays fully on the hood. Copy the mat design exactly from the first photo: black carpet, black stitched edge, one cut-out at the top left only, three crosses on a hill, dotted rays, and one winding path of small dots. Its lights are OFF, so every dot is a small, dull, pale bead with no glow. No hands, no plastic, no knife. Real iPhone photo, vertical 9:16, no text, no logos.

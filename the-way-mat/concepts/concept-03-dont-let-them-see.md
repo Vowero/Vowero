@@ -21,7 +21,9 @@ Sound: "Ordinary (Wedding Version)", Alex Warren, tiktok.com/music/x-74831686959
 | 8.25 to 9.25 | Open door | demos-v3/6 |
 | 9.25 to 10.4 | Back seat | demos-v3/7 |
 
-No roll out: the hood and angle in the new photos do not match that clip.
+Next cut (v3): the roll out goes back in, on the same car as the plastic photos.
+0.00 to 2.50 plastic, 2.50 to 3.90 roll out (NEW, images 10 and 11), 3.90 to 4.90 install, 4.90 to 6.88 remote with light on at 5.46, then path, door and back seat as above.
+Do not use demos-v3/2 here, it is a different car.
 
 Caption: He already lit the way ✝️ #christiantiktok #jesus #cartok #caraccessories
 

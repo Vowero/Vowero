@@ -1,26 +1,26 @@
 # Concept 4: Run to, avatar reaction
 
 Reference: https://www.instagram.com/reel/DbZ9SuKoz0O/ (shocked faces in aisle, whip, product on shelf, demo, JK).
-Status: done. Niche: Christians. Store: AutoZone (text only, no store branding in any frame). Length: 14.4s.
+Status: done. Niche: Christians. Store: AutoZone (text only, no store branding in any frame). Length: 13.2s.
 
 ## Final cut (videos/concept-04-avatar-reaction-final.mp4)
 | Time | Shot | Clip |
 |---|---|---|
-| 0.00 to 3.29 | Shocked couple, whip pan, box with gold cross on shelf (lands about 2.5) | demos-v4/0-shocked-couple-to-box |
-| 3.29 to 4.83 | Roll out | demos-v4/2 |
-| 4.83 to 6.42 | Install | demos-v4/3 |
-| 6.42 to 7.96 | Remote click, light on at 6.67 | demos-v4/4 |
-| 7.96 to 9.50 | Path | demos-v4/5 |
-| 9.50 to 10.79 | Open door | demos-v4/6 |
-| 10.79 to 14.42 | Back seat | demos-v4/7 |
+| 0.00 to 3.17 | Shocked couple, whip pan, box with gold cross on shelf (lands about 2.3) | demos-v4/0-shocked-couple-to-box |
+| 3.17 to 4.33 | Roll out | demos-v4/2 |
+| 4.33 to 5.50 | Install | demos-v4/3 |
+| 5.50 to 6.88 | Remote click, light on at 5.75 ("ordinary") | demos-v4/4 |
+| 6.88 to 8.33 | Path | demos-v4/5 |
+| 8.33 to 9.63 | Open door | demos-v4/6 |
+| 9.63 to 13.21 | Back seat | demos-v4/7 |
 
 ## On-screen text
 | Time | Text |
 |---|---|
-| 0.00 to 6.67 | Christians... RUN to AutoZone 😱✝️ |
-| 9.50 to 14.42 | JK... we sell these 😅 Comment "LIGHT" for the link 🙏 |
+| 0.00 to 5.75 | Christians... RUN to AutoZone 😱✝️ |
+| 8.33 to 13.21 | JK... we sell these 😅 Comment "LIGHT" for the link 🙏 |
 
-Sound: God Is Good (Christ Lives & Jovem) https://www.tiktok.com/music/x-7511398443156539408
+Sound: Ordinary (Wedding Version), Alex Warren, start at about 15.35s ("The angels up in the clouds") https://www.tiktok.com/music/x-7483168695965419521
 Caption: The way was lit long before we got here ✝️ #christiantiktok #jesus #cartok #caraccessories
 
 ## Photo A (faces)

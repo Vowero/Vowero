@@ -1,7 +1,7 @@
 # Concept 5: Curtain drop, RUN to the store
 
 Reference: Instagram reel, concept 5 in the library (two staff hold a black curtain, it drops at about 2.7s, display behind it, shoppers grab a box, demo, comment line).
-Status: waiting on two photos. Niche: Christian drivers. Store: Target (text only, plain red polos, no store branding in any frame).
+Status: photos ready (frames-v4/13-cloth-covering.png is the start, 14-boxes-revealed.png is the end), clip waiting for credit approval. Niche: Christian drivers. Store: Costco (text only, the photos show a warehouse store, plain navy polos, no store branding).
 
 ## Plan
 | Time | Shot | Source |
@@ -10,9 +10,11 @@ Status: waiting on two photos. Niche: Christian drivers. Store: Target (text onl
 | then | Roll out, install, remote click with light on, path, open door, back seat | demos-v4/2 to 7 (reused) |
 
 ## On-screen text
-- Start until the light turns on: Christian drivers DON'T walk, RUN to Target 🥹✝️
+- Start until the light turns on: Christian drivers DON'T walk, RUN to Costco 🥹✝️
 - Nothing in the middle
 - Last wide shots to the end: JK... we sell these 😅 Comment "CROSS" for the link 🙏
+
+The final photos use a burgundy cloth, navy polos and a pallet stack instead of the rack in the prompts below.
 
 ## Photo B, made first (cloth down)
 Attach frames-v4/12-box-shelf-flipped.jpg for the box.

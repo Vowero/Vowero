@@ -1,7 +1,9 @@
 # Concept 5: Curtain drop, RUN to the store
 
 Reference: Instagram reel, concept 5 in the library (two staff hold a black curtain, it drops at about 2.7s, display behind it, shoppers grab a box, demo, comment line).
-Status: photos ready (frames-v4/13-cloth-covering.png is the start, 14-boxes-revealed.png is the end), clip waiting for credit approval. Niche: Christian drivers. Store: Costco (text only, the photos show a warehouse store, plain navy polos, no store branding).
+Status: clip done and checked (demos-v4/0-cloth-drop-720p.mp4). Final edit waits for the new showcase (showcase-v5.md). Niche: Christian drivers. Store: Costco (text only, the photos show a warehouse store, plain navy polos, no store branding).
+
+Sound: "God, thank you for everything", Christ Lives, Jovem Italo and Italo Souza, tiktok.com/music/x-7598942679124969473. Found on tiktok.com/@chrisward1978/video/7702875859060821279 (2.4M views, crystal cross for the car). "for the light" is sung at 5.6s, so the mat turns on there.
 
 ## Plan
 | Time | Shot | Source |
